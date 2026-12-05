@@ -1038,6 +1038,19 @@
         "checkpoint_url": "https://github.com/mvsepless-resources/model_files/releases/download/mel-band-roformer/mbr_karaoke28022025_gabox.ckpt",
         "config_url": "https://github.com/mvsepless-resources/model_files/releases/download/mel-band-roformer/mbr_karaoke28022025_gabox_config.yaml"
     },
+    "mbr_karaoke30112026_gabox": {
+        "model_type": "mel_band_roformer",
+        "category": "Караоке",
+        "id": 1588127,
+        "full_name": "Mel-Band Roformer Karaoke Invert Fullness 30-11-2026 by GaboxR67",
+        "stems": [
+            "other",
+            "vocals"
+        ],
+        "target_instrument": "other",
+        "checkpoint_url": "https://github.com/mvsepless-resources/model_files/releases/download/mel-band-roformer/mbr_karaoke30112026_gabox.ckpt",
+        "config_url": "https://github.com/mvsepless-resources/model_files/releases/download/mel-band-roformer/mbr_karaoke30112026_gabox_config.yaml"
+    },
     "mbr_karaoke1_gabox": {
         "model_type": "mel_band_roformer",
         "category": "Караоке",
