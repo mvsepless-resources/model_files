@@ -1051,6 +1051,32 @@
         "checkpoint_url": "https://github.com/mvsepless-resources/model_files/releases/download/mel-band-roformer/mbr_karaoke30112026_gabox.ckpt",
         "config_url": "https://github.com/mvsepless-resources/model_files/releases/download/mel-band-roformer/mbr_karaoke30112026_gabox_config.yaml"
     },
+    "mbr_karaoke06122026_gabox": {
+        "model_type": "mel_band_roformer",
+        "category": "Караоке",
+        "id": 1476322,
+        "full_name": "Mel-Band Roformer Karaoke Invert Fullness 06-12-2026 by GaboxR67",
+        "stems": [
+            "other",
+            "vocals"
+        ],
+        "target_instrument": "other",
+        "checkpoint_url": "https://github.com/mvsepless-resources/model_files/releases/download/mel-band-roformer/mbr_karaoke06122026_gabox.ckpt",
+        "config_url": "https://github.com/mvsepless-resources/model_files/releases/download/mel-band-roformer/mbr_karaoke06122026_gabox_config.yaml"
+    },
+    "mbr_karaoke_invert_hy_gabox_aufr33": {
+        "model_type": "mel_band_roformer",
+        "category": "Караоке",
+        "id": 1342445,
+        "full_name": "Mel-Band Roformer Karaoke Invert Fullness HY by GaboxR67 & Aufr33",
+        "stems": [
+            "other",
+            "vocals"
+        ],
+        "target_instrument": "other",
+        "checkpoint_url": "https://github.com/mvsepless-resources/model_files/releases/download/mel-band-roformer/mbr_karaoke_invert_hy_gabox_aufr33.ckpt",
+        "config_url": "https://github.com/mvsepless-resources/model_files/releases/download/mel-band-roformer/mbr_karaoke_invert_hy_gabox_aufr33_config.yaml"
+    },
     "mbr_karaoke1_gabox": {
         "model_type": "mel_band_roformer",
         "category": "Караоке",
@@ -2871,6 +2897,20 @@
         "target_instrument": "Delimit",
         "checkpoint_url": "https://github.com/mvsepless-resources/model_files/releases/download/bs-roformer/bs_delimit_becruily.ckpt",
         "config_url": "https://github.com/mvsepless-resources/model_files/releases/download/bs-roformer/bs_delimit_becruily_config.yaml"
+    },
+    "bs_piano_guitar_becruily": {
+        "model_type": "bs_roformer",
+        "category": "Гитара и пианино",
+        "id": 2516867,
+        "full_name": "BS-Roformer Piano & Guitar by Becruily",
+        "stems": [
+            "piano",
+            "guitar",
+            "other"
+        ],
+        "target_instrument": null,
+        "checkpoint_url": "https://github.com/mvsepless-resources/model_files/releases/download/bs-roformer/bs_piano_guitar_becruily.ckpt",
+        "config_url": "https://github.com/mvsepless-resources/model_files/releases/download/bs-roformer/bs_piano_guitar_becruily_config.yaml"
     },
     "bs_mega_53stem_full_mvsep": {
         "model_type": "bs_roformer",
@@ -5137,8 +5177,8 @@
             "vocals"
         ],
         "target_instrument": null,
-        "checkpoint_url": "https://github.com/mvsepless-resources/model_files/releases/download/scnet/scnet_xl_4stem_zftrubo.ckpt",
-        "config_url": "https://github.com/mvsepless-resources/model_files/releases/download/scnet/scnet_xl_4stem_zftrubo_config.yaml"
+        "checkpoint_url": "https://github.com/mvsepless-resources/model_files/releases/download/scnet/scnet_xl_4stem_zfturbo.ckpt",
+        "config_url": "https://github.com/mvsepless-resources/model_files/releases/download/scnet/scnet_xl_4stem_zfturbo_config.yaml"
     },
     "scnet_huge_4stem_aname": {
         "model_type": "scnet",
@@ -5253,8 +5293,8 @@
             "vocals"
         ],
         "target_instrument": null,
-        "checkpoint_url": "https://github.com/mvsepless-resources/model_files/releases/download/scnet/scnet_masked_small_4stem_zftrubo.ckpt",
-        "config_url": "https://github.com/mvsepless-resources/model_files/releases/download/scnet/scnet_masked_small_4stem_zftrubo_config.yaml"
+        "checkpoint_url": "https://github.com/mvsepless-resources/model_files/releases/download/scnet/scnet_masked_small_4stem_zfturbo.ckpt",
+        "config_url": "https://github.com/mvsepless-resources/model_files/releases/download/scnet/scnet_masked_small_4stem_zfturbo_config.yaml"
     },
     "scnet_masked_xl_ihf_4stem_zfturbo": {
         "model_type": "scnet_masked",
@@ -5268,8 +5308,8 @@
             "vocals"
         ],
         "target_instrument": null,
-        "checkpoint_url": "https://github.com/mvsepless-resources/model_files/releases/download/scnet/scnet_masked_xl_ihf_4stem_zftrubo.ckpt",
-        "config_url": "https://github.com/mvsepless-resources/model_files/releases/download/scnet/scnet_masked_xl_ihf_4stem_zftrubo_config.yaml"
+        "checkpoint_url": "https://github.com/mvsepless-resources/model_files/releases/download/scnet/scnet_masked_xl_ihf_4stem_zfturbo.ckpt",
+        "config_url": "https://github.com/mvsepless-resources/model_files/releases/download/scnet/scnet_masked_xl_ihf_4stem_zfturbo_config.yaml"
     },
     "scnet_tran_4stem_zfturbo": {
         "model_type": "scnet_tran",
@@ -5283,8 +5323,8 @@
             "vocals"
         ],
         "target_instrument": null,
-        "checkpoint_url": "https://github.com/mvsepless-resources/model_files/releases/download/scnet/scnet_tran_4stem_zftrubo.ckpt",
-        "config_url": "https://github.com/mvsepless-resources/model_files/releases/download/scnet/scnet_tran_4stem_zftrubo_config.yaml"
+        "checkpoint_url": "https://github.com/mvsepless-resources/model_files/releases/download/scnet/scnet_tran_4stem_zfturbo.ckpt",
+        "config_url": "https://github.com/mvsepless-resources/model_files/releases/download/scnet/scnet_tran_4stem_zfturbo_config.yaml"
     },
     "scnet_jazz_4stem_jorisvaneyghen": {
         "model_type": "scnet",
