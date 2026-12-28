@@ -2681,7 +2681,7 @@
         "model_type": "bs_roformer",
         "category": "Басс",
         "id": 263,
-        "full_name": "BS Roformer Bass by Xlance",
+        "full_name": "BS Roformer Bass (From SW) by Xlance",
         "stems": [
             "bass",
             "other"
@@ -2694,7 +2694,7 @@
         "model_type": "bs_roformer",
         "category": "Ударные",
         "id": 264,
-        "full_name": "BS Roformer Drums v1 by Xlance",
+        "full_name": "BS Roformer Drums (From SW) by Xlance",
         "stems": [
             "drums",
             "other"
@@ -2720,7 +2720,7 @@
         "model_type": "bs_roformer",
         "category": "Гитара",
         "id": 266,
-        "full_name": "BS Guitar by Kimberley Xlance",
+        "full_name": "BS Roformer Guitar (From SW) by Xlance",
         "stems": [
             "guitar",
             "other"
